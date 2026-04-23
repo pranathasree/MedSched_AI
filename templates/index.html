@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>MedSched AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="form-container">
+
+<h2>MedSched AI</h2>
+<p class="subtitle">Smart Doctor Appointment System</p>
+
+<form method="POST">
+
+<div class="input-group">
+<label>Full Name</label>
+<input 
+    type="text" 
+    name="name" 
+    required 
+    minlength="3"
+    maxlength="50"
+    pattern="[A-Za-z ]+"
+    title="Name should contain only letters (Example: Rahul Sharma)">
+</div>
+
+<div class="input-group">
+<label>Age</label>
+<input 
+    type="number" 
+    name="age" 
+    required 
+    min="1" 
+    max="120"
+    title="Age must be between 1 and 120">
+</div>
+
+<div class="input-group">
+<label>Email Address</label>
+<input 
+    type="email" 
+    name="email" 
+    required
+    title="Enter a valid email address">
+</div>
+
+<div class="input-group">
+<label>Phone Number</label>
+<input 
+    type="tel" 
+    name="phone" 
+    required 
+    pattern="[6-9][0-9]{9}"
+    maxlength="10"
+    title="Enter a valid 10-digit phone number starting with 6-9">
+</div>
+
+<div class="input-group">
+<label>Preferred Date</label>
+<input 
+    type="date" 
+    name="preferred_date" 
+    required>
+</div>
+
+<div class="input-group">
+<label>Describe Your Symptoms</label>
+<textarea 
+    name="symptoms"
+    required
+    minlength="10"
+    title="Please describe medical symptoms (example: chest pain, fever, headache)">
+</textarea>
+</div>
+
+<button type="submit">Book Appointment</button>
+
+</form>
+
+</div>
+</div>
+
+</body>
+
+</html>

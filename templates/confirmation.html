@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointment Confirmed</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="overlay">
+    <div class="form-container">
+
+        <h2>Appointment Confirmed ✅</h2>
+        <p class="subtitle">Your appointment has been successfully booked</p>
+
+        <div class="details">
+
+            <p><b>Patient:</b> {{ name }}</p>
+
+            <p><b>Department:</b> {{ department }}</p>
+
+            <p><b>Doctor:</b> {{ doctor }}</p>
+
+            <p><b>Date:</b> {{ date }}</p>
+
+            <p><b>Time:</b> {{ time }}</p>
+
+        </div>
+
+        <br>
+
+        <a href="/" class="home-btn">Book Another Appointment</a>
+
+    </div>
+</div>
+
+</body>
+</html>
